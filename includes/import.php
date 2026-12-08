@@ -81,6 +81,11 @@ function pmprolml_pmproiucsv_after_member_import( $user, $membership_id, $order 
 		pmpro_do_action_after_all_membership_level_changes();
 	}
 
+	// Don't save a lock for a level the member doesn't hold after the import, such as a row imported as cancelled.
+	if ( ! empty( $membership_id ) && ! pmpro_hasMembershipLevel( (int)$membership_id, $user->ID ) ) {
+		return;
+	}
+
 	// If an order was created during this import, it has already been tracked as this lock's checkout order.
 	pmprolml_add_lock_for_user( $user->ID, (int)$membership_id, $expiration, $payments_required );
 }
