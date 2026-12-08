@@ -2,8 +2,8 @@
 Contributors: strangerstudios
 Tags: paid memberships pro, pmpro, restrict, lock, membership
 Requires at least: 4.0
-Tested up to: 7.1
-Stable tag: 1.1.2
+Tested up to: 7.2
+Stable tag: 1.1.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -50,6 +50,13 @@ Please post it in the GitHub issue tracker here: https://github.com/strangerstud
 Please visit our premium support site at https://www.paidmembershipspro.com for more documentation and our support forums.
 
 == Changelog ==
+= 1.1.3 - 2026-12-08 =
+* BUG FIX/ENHANCEMENT: Locked members can no longer check out again for their own locked level in single-selection level groups, which matches multiple-selection groups and All Levels locks. Locked members can no longer renew their locked level early through checkout. #49 (@dparker1005)
+* BUG FIX: Fixed the "View Locked Members" link not showing on the Plugins page. #46 (@dparker1005)
+* BUG FIX: Fixed locks imported with Import Users from CSV being overwritten by the level's own lock settings. Lock values in the CSV now replace the level's lock settings. #47 (@dparker1005)
+* BUG FIX: Fixed payment-based locks counting payments differently depending on the site's timezone. #48 (@dparker1005)
+* BUG FIX: Fixed the "Locked" Members List filter and CSV export including members whose locks had expired or whose payment requirement was already met. #50 (@dparker1005)
+
 = 1.1.2 - 2026-11-18 =
 * BUG FIX: Fixed an issue where members with a lock on all levels could be redirected from every page when the Levels or Cancel page setting was empty. #45 (@dparker1005)
 

@@ -82,7 +82,7 @@ add_action('admin_footer', 'pmprolml_admin_footer_js', 99);
  *
  * The query using this must alias the users table as `u` and the memberships users table as `mu`.
  *
- * @since TBD
+ * @since 1.1.3
  *
  * @return string The SQL condition, wrapped in parentheses.
  */
@@ -131,7 +131,7 @@ add_action('pmpro_members_list_sql', 'pmprolml_pmpro_members_list_sql');
 /**
  * Only export locked members when the Members List is filtered to "Locked".
  *
- * @since TBD
+ * @since 1.1.3
  *
  * @param string $filter  The SQL that limits the export to the selected level or status.
  * @param array  $filters The filters that the export was started with.
