@@ -205,10 +205,11 @@ function pmprolml_get_checkout_order_id_for_lock( $user_id, $level_id ) {
  *
  * Only orders with a status of "success" and a total greater than zero are counted.
  * When a lock is passed, only payments belonging to the member's current membership are
- * counted: successful orders dated after the member's previous membership ended, or all
- * of their successful orders if they have not held this membership before. This includes
- * the payment that started the current membership, which is dated just before the
- * membership start date.
+ * counted. For locks added at checkout, that is the checkout order plus successful orders
+ * dated on or after the membership start date. For other locks, it is successful orders
+ * dated after the member's previous membership ended, or all of their successful orders
+ * if they have not held this membership before. This includes the payment that started
+ * the current membership, which is dated just before the membership start date.
  *
  * @since 1.1
  *
@@ -242,6 +243,10 @@ function pmprolml_count_successful_payments_for_user( $user_id, $level_id, $lock
 		if ( empty( $startdate ) || '0000-00-00 00:00:00' === $startdate ) {
 			// There is no active membership to compare against. Fall back to the lock creation time.
 			$since = gmdate( 'Y-m-d H:i:s', (int)$lock['created'] );
+		} elseif ( ! empty( $lock['first_order_id'] ) ) {
+			// The checkout order is counted by ID below, so count the other orders from the start date.
+			// Membership dates are saved in the site's timezone and order timestamps in UTC.
+			$since = get_gmt_from_date( $startdate );
 		} else {
 			// Membership dates are saved in the site's timezone and order timestamps in UTC, and the order
 			// that starts a membership is saved shortly before the membership itself. So instead of comparing
