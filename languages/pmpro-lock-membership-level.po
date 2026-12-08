@@ -2,40 +2,40 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Paid Memberships Pro - Lock Membership Level 1.1.2\n"
-"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
-"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-18T18:06:42+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-08T15:53:43+00:00\n"
+"Project-Id-Version: Paid Memberships Pro - Lock Membership Level 1.1.3\n"
+"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "X-Domain: pmpro-lock-membership-level\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: pmpro-lock-membership-level.php
+#: pmpro-lock-membership-level.php:5
 msgid "Paid Memberships Pro - Lock Membership Level"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: pmpro-lock-membership-level.php
+#: pmpro-lock-membership-level.php:7
 msgid "https://www.paidmembershipspro.com/add-ons/pmpro-lock-membership-level/"
 msgstr ""
 
 #. Description of the plugin
-#: pmpro-lock-membership-level.php
+#: pmpro-lock-membership-level.php:9
 msgid "Lock membership level changes for specific users or by level."
 msgstr ""
 
 #. Author of the plugin
-#: pmpro-lock-membership-level.php
+#: pmpro-lock-membership-level.php:13
 msgid "Paid Memberships Pro"
 msgstr ""
 
 #. Author URI of the plugin
-#: pmpro-lock-membership-level.php
+#: pmpro-lock-membership-level.php:15
 msgid "https://www.paidmembershipspro.com"
 msgstr ""
 
@@ -61,8 +61,8 @@ msgstr ""
 
 #: pmpro-lock-membership-level.php:100
 #: includes/deprecated.php:54
-#: includes/import.php:14
 #: includes/deprecated.php:58
+#: includes/import.php:14
 #: includes/import.php:18
 msgid "Lock Membership Level"
 msgstr ""
@@ -76,10 +76,10 @@ msgstr ""
 #: pmpro-lock-membership-level.php:109
 #: pmpro-lock-membership-level.php:350
 #: includes/admin-settings.php:66
-#: includes/deprecated.php:63
 #: includes/admin-settings.php:72
 #: includes/admin-settings.php:85
 #: includes/admin-settings.php:99
+#: includes/deprecated.php:63
 #: includes/deprecated.php:67
 msgid "Unlock When?"
 msgstr ""
@@ -88,23 +88,23 @@ msgstr ""
 #: pmpro-lock-membership-level.php:353
 #: classes/pmprolml-class-member-edit-panel.php:79
 #: classes/pmprolml-class-member-edit-panel.php:120
-#: includes/admin-settings.php:69
-#: includes/deprecated.php:66
 #: classes/pmprolml-class-member-edit-panel.php:121
-#: includes/admin-settings.php:75
 #: classes/pmprolml-class-member-edit-panel.php:96
 #: classes/pmprolml-class-member-edit-panel.php:139
+#: includes/admin-settings.php:69
+#: includes/admin-settings.php:75
 #: includes/admin-settings.php:88
 #: includes/admin-settings.php:102
+#: includes/deprecated.php:66
 #: includes/deprecated.php:70
 msgid "Never"
 msgstr ""
 
 #: pmpro-lock-membership-level.php:113
 #: classes/pmprolml-class-member-edit-panel.php:121
-#: includes/deprecated.php:67
 #: classes/pmprolml-class-member-edit-panel.php:122
 #: classes/pmprolml-class-member-edit-panel.php:140
+#: includes/deprecated.php:67
 #: includes/deprecated.php:71
 msgid "Specific Date"
 msgstr ""
@@ -117,6 +117,7 @@ msgstr ""
 #: includes/frontend.php:187
 #: includes/frontend.php:285
 #: includes/frontend.php:303
+#: includes/frontend.php:300
 msgid "Return to Your Account"
 msgstr ""
 
@@ -218,6 +219,7 @@ msgstr ""
 #: includes/memberslist.php:122
 #: includes/memberslist.php:184
 #: includes/memberslist.php:191
+#: includes/memberslist.php:243
 msgid "View Locked Members"
 msgstr ""
 
@@ -328,6 +330,7 @@ msgstr ""
 #: includes/frontend.php:178
 #: includes/frontend.php:276
 #: includes/frontend.php:292
+#: includes/frontend.php:289
 #, php-format
 msgid "Your %s membership level is locked. You are not allowed to change that membership level."
 msgstr ""
@@ -335,6 +338,7 @@ msgstr ""
 #: includes/frontend.php:180
 #: includes/frontend.php:278
 #: includes/frontend.php:296
+#: includes/frontend.php:293
 msgid "Your membership levels are locked. You are not allowed to change your membership levels."
 msgstr ""
 
@@ -415,17 +419,20 @@ msgstr ""
 
 #: includes/frontend.php:169
 #: includes/frontend.php:183
+#: includes/frontend.php:179
 msgid "This membership is locked and cannot be cancelled. Please contact the site administrator for assistance."
 msgstr ""
 
 #: includes/frontend.php:230
 #: includes/frontend.php:244
+#: includes/frontend.php:241
 msgid "This membership is locked and cannot be changed. Please contact the site administrator for assistance."
 msgstr ""
 
 #. translators: %d: number of successful payments required to unlock.
 #: includes/frontend.php:360
 #: includes/frontend.php:378
+#: includes/frontend.php:375
 #, php-format
 msgid "This membership is locked until %d successful payments have been made."
 msgstr ""
@@ -433,12 +440,14 @@ msgstr ""
 #. translators: %s: the date the lock expires.
 #: includes/frontend.php:366
 #: includes/frontend.php:384
+#: includes/frontend.php:381
 #, php-format
 msgid "This membership is locked until %s."
 msgstr ""
 
 #: includes/frontend.php:370
 #: includes/frontend.php:388
+#: includes/frontend.php:385
 msgid "This membership is locked and cannot be changed."
 msgstr ""
 
